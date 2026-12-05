@@ -1,0 +1,9 @@
+.godot/
+/build/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pfx
+*.zip
+*.log
